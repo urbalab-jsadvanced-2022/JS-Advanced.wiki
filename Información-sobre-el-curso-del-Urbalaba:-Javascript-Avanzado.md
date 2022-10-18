@@ -9,3 +9,7 @@
 [TU02 - Functions](https://1drv.ms/b/s!Ah8F6Bv1z317g94i4Pt7La_89pI6Gg?e=bI9pkJ)
 
 [TU02 - Functions. Practice](https://1drv.ms/b/s!Ah8F6Bv1z317g94jKgJRYqtP1zBC8g?e=7HytSZ)
+
+[TU03 - Modules and Unit Testing](https://1drv.ms/b/s!Ah8F6Bv1z317g94kW2VcChV51wV5WA?e=pnyjqb)
+
+[TU04 - Objects.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94vEIUFm_pN1H6_sg?e=yQ6B8v)
