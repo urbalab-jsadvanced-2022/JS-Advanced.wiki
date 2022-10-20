@@ -13,3 +13,5 @@
 [TU03 - Modules and Unit Testing](https://1drv.ms/b/s!Ah8F6Bv1z317g94kW2VcChV51wV5WA?e=pnyjqb)
 
 [TU04 - Objects.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94vEIUFm_pN1H6_sg?e=yQ6B8v)
+
+[TU05 - Classes.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94uVNqvlI0I1Lk5MQ?e=QktmMf)
