@@ -21,3 +21,7 @@
 [TU07 - Map and Set.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94s2zkJZSj_aKuY1Q?e=rn4Ucs)
 
 [TU08 - Rest and spread.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94rdSSHvBkiocewzw?e=T3Fx8y)
+
+[TU09 - Error Handling.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94q1ze9N-Ro2DPucg?e=WKyxr4)
+
+[TU10 - Storing data in the browser.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94pC-PRef4fBrxlgw?e=RPFSnr)
