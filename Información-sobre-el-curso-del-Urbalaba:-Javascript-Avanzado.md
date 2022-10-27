@@ -25,3 +25,13 @@
 [TU09 - Error Handling.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94q1ze9N-Ro2DPucg?e=WKyxr4)
 
 [TU10 - Storing data in the browser.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94pC-PRef4fBrxlgw?e=RPFSnr)
+
+[TU10 - Ejercicio. Algoritmo a seguir.xlsx](https://1drv.ms/x/s!Ah8F6Bv1z317g-A2QQL9pgW-GSo-yg?e=fKqoyq)
+
+[TU11 - Promises.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94oTSwZPllkv-MtOA?e=BTCoab)
+
+[TU12 - Network Requests.pdf]()
+
+[TU13 - Web APIs.pdf]()
+
+[TU14 - Javascript Tools.pdf]()
