@@ -30,6 +30,9 @@
 
 [TU11 - Promises.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94oTSwZPllkv-MtOA?e=BTCoab)
 
+
+# PENDIENTE DE PUBLICAR
+
 [TU12 - Network Requests.pdf]()
 
 [TU13 - Web APIs.pdf]()
