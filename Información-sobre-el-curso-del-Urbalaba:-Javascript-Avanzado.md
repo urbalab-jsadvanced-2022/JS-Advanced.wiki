@@ -32,10 +32,8 @@
 
 [TU12 - Network Requests.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94nnxcGiNjRrlYK5A?e=vQ3SZZ)
 
+[TU13 - Web APIs.pdf](https://1drv.ms/b/s!Ah8F6Bv1z317g94nnxcGiNjRrlYK5A?e=lkQig8)
+
 ### PENDIENTE DE PUBLICAR
-
-
-
-[TU13 - Web APIs.pdf]()
 
 [TU14 - Javascript Tools.pdf]()
